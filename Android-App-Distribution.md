@@ -1,0 +1,3 @@
+The DuckDuckGo Search & Stories app for Android is distributed to the Google Play store as well as directly from the <a href="https://duckduckgo.com/app">DuckDuckGo mobile app page</a>.
+
+...more to come...
